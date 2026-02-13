@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Paru ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+    color: #4a1c2b;
+    text-align: center;
+}
+
+.container {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-top: 30px;
+}
+
+.image-row img {
+    margin: 8px;
+    border-radius: 10px;
+}
+
+.letter {
+    background: rgba(255,255,255,0.85);
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 30px;
+    line-height: 1.7;
+    font-size: 1.05em;
+}
+
+.proposal {
+    margin-top: 40px;
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+.buttons {
+    margin-top: 20px;
+    position: relative;
+}
+
+button {
+    font-size: 1.1em;
+    padding: 12px 25px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
+
+#yesBtn {
+    background: #ff4d6d;
+    color: white;
+}
+
+#noBtn {
+    background: #ccc;
+    position: absolute;
+}
+
+footer {
+    margin: 40px 0;
+    font-style: italic;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 AUDIO (hidden, plays on Yes click) -->
+<audio id="bgMusic" loop>
+    <source src="audio.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+    <h1>Paru ❤️</h1>
+
+    <div class="image-row">
+        <img src="ma.PNG" width="150" height="175" alt="Us">
+        <img src="us.jpg" width="150" height="175" alt="Us">
+        <img src="couple.png" width="150" height="175" alt="Couple">
+        <img src="hami.png" width="250" height="175" alt="Memory">
+    </div>
+
+    <div class="letter">
+        <p>Paru,</p>
+
+        <p>
+        For few years, distance has tested us, but it never weakened us.
+        Every mile between us only reminded me how deeply I love you.
+        </p>
+
+        <p>
+        Even when we’re apart, you’re always with me — in my thoughts, my heart,
+        and everything I do.
+        </p>
+
+        <p>
+        Your smile, your voice, your eyes, your love — all of you.
+        Thank you for choosing us every single day, even when it’s hard.
+        </p>
+
+        <p>
+        One day, distance will disappear, but my love for you never will.
+        </p>
+
+        <p>
+        Forever yours,<br>
+        <strong>Manish ❤️</strong>
+        </p>
+    </div>
+
+    <div class="proposal">
+        Will you be my Valentine, Paru 😙
+    </div>
+
+    <div class="buttons">
+        <button id="yesBtn">Yes ❤️</button>
+        <button id="noBtn">No 🙈</button>
+    </div>
+
+    <footer>
+        Made with love by Manish 💕
+    </footer>
+</div>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+const yesBtn = document.getElementById("yesBtn");
+const music = document.getElementById("bgMusic");
+
+// No button runs away
+noBtn.addEventListener("mouseover", () => {
+    const x = Math.random() * (window.innerWidth - 100);
+    const y = Math.random() * (window.innerHeight - 100);
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+});
+
+// YES button plays music
+yesBtn.addEventListener("click", () => {
+    music.play();
+    alert("You made me the happiest person in the world ❤️💍");
+});
+</script>
+
+</body>
+</html>
